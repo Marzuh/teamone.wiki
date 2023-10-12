@@ -1,4 +1,4 @@
-## Done:
+## To-do:
 - [x] Technology Setup and Familiarization
 > - We successfully set up the required technology stack and gained a deep understanding of the tools and frameworks that will be essential for our project's success.
 
