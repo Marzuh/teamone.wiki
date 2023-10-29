@@ -10,4 +10,7 @@
 > - We are working on optimizing video recording so that it does not heavily load the processor and memory, and the recorded recording does not take up much space
 
 - [ ] Add puppeteer functionality to understand who is active speaker in meeting. (WIP)
-> - We are working on understanding when the user is silent and when he speaksю
+> - We are working on understanding when the user is silent and when he speaks.
+
+- [x] Fixes
+> - We fixed the login in to teams meetings (there was a problem in chrome site settings permissions)
