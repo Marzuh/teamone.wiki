@@ -1,6 +1,6 @@
 ## To-do:
 
-- [x] Getting User Information and User Count (Done) (2 weeks) [commit](https://github.com/Marzuh/teamone/tree/6-add-puppeteer-functionality-to-scrape-participants-data)
+- [x] Getting User Information and User Count (Done) (Kristina, 2 weeks) [commit](https://github.com/Marzuh/teamone/tree/6-add-puppeteer-functionality-to-scrape-participants-data)
 > - We developed the ability to retrieve basic user information like nickname and role, and save it to csv file with some interval (current is 10s) to get overview of users in different moments.
 
 - [x] Test current functionality with real meeting (3h)
