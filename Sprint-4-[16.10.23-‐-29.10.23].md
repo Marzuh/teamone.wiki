@@ -9,7 +9,7 @@
 - [x] Check memory usage and prevent memory leakage when saving 1h+ meetings.(Aleksei)
 > - We are working on optimizing video recording so that it does not heavily load the processor and memory, and the recorded recording does not take up much space.
 
-- [ ] Add puppeteer functionality to understand who is active speaker in meeting. (WIP) (Liza, Kristina)
+- [ ] Add puppeteer functionality to understand who is active speaker in meeting. (WIP) (Liza, Kristina) [commit](https://github.com/Marzuh/teamone/tree/5-add-puppeteer-functionality-to-understand-who-is-active-speaker-in-meeting)
 > - We are working on a detection of user speech and periods of silence.
 
 - [x] Fixes(Aleksei, Liza) [commit](https://github.com/Marzuh/teamone/commits/feature/add-server-part-liza)
