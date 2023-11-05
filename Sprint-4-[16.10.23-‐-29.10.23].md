@@ -12,5 +12,5 @@
 - [ ] Add puppeteer functionality to understand who is active speaker in meeting. (WIP) (Liza, Kristina)
 > - We are working on a detection of user speech and periods of silence.
 
-- [x] Fixes(Aleksei, Liza)
+- [x] Fixes(Aleksei, Liza) [commit](https://github.com/Marzuh/teamone/commits/feature/add-server-part-liza)
 > - We fixed the login in to teams meetings (there was a problem in chrome site settings permissions
